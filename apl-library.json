@@ -1,0 +1,20 @@
+{
+  "name": "robotframework_imaplibrary2",
+  "package": "robotframework-imaplibrary2",
+  "version": "1.0.0",
+  "title": "مكتبة robotframework_imaplibrary2 — مكتبة ImapLibrary2 للغة APL للغة APL",
+  "description": "مكتبة ImapLibrary2 للغة APL. كلمات عربية للغة APL تلف حزمة ImapLibrary2.",
+  "entry": "robotframework_imaplibrary2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "robotframework-imaplibrary2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "robotframework_imaplibrary2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_imaplibrary2"
+}
