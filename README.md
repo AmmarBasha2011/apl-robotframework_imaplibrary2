@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة robotframework_imaplibrary2 للغة APL
 
 مكتبة ImapLibrary2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ImapLibrary2`.
